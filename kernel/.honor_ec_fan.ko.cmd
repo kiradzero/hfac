@@ -1,0 +1,1 @@
+savedcmd_honor_ec_fan.ko := ld.lld -r -m elf_x86_64 -mllvm -import-instr-limit=5 -z noexecstack --build-id=sha1  -T /usr/src/linux-headers-7.1.2-0-generic/scripts/module.lds -o honor_ec_fan.ko honor_ec_fan.o honor_ec_fan.mod.o .module-common.o

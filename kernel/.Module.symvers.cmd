@@ -1,0 +1,1 @@
+savedcmd_Module.symvers :=  /usr/src/linux-headers-7.1.2-0-generic/scripts/mod/modpost -M -m -b        -o Module.symvers -n -T modules.order -i /usr/src/linux-headers-7.1.2-0-generic/Module.symvers -e 
