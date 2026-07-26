@@ -1,0 +1,16 @@
+# Build artifacts.
+compile_commands.json
+zig-out/
+.zig-cache/
+*.o
+*.ko
+*.ko.zst
+*.mod
+*.mod.c
+*.mod.o
+kernel/Module.symvers
+kernel/modules.order
+
+# Instrumented-run data from the tuning sessions.
+*.log
+*.csv
